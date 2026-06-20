@@ -439,3 +439,4 @@ export const musicians: MusicianProfile[] = [
 export const allInstruments = Array.from(new Set(musicians.map(m => m.instrument))).sort();
 export const allGenres = Array.from(new Set(musicians.flatMap(m => m.genres))).sort();
 // adjust
+// works
